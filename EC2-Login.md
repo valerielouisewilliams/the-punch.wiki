@@ -3,11 +3,11 @@ This project’s backend is hosted on an AWS EC2 instance (Amazon Linux).
 Access is done via SSH using a .pem key file.
 
 ## Prerequisites
-An AWS EC2 key pair file (e.g. punch-ec2-key.pem)
-The key file downloaded locally
-SSH installed on your machine
-The EC2 instance is running
-Port 22 (SSH) is allowed in the EC2 security group
+* An AWS EC2 key pair file (e.g. punch-ec2-key.pem)
+* The key file downloaded locally
+* SSH installed on your machine
+* The EC2 instance is running
+* Port 22 (SSH) is allowed in the EC2 security group
 
 ## Steps
 ### 1. Locate the EC2 Public IP Address
