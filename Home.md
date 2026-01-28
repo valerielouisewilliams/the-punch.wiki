@@ -2,12 +2,13 @@
 
 ---
 
-## Quick Links
-### [Project Sketch] (https://github.com/valerielouisewilliams/the-punch/wiki/project-sketch.md)
+## Quick Links 
 
-### [AWS Notes] (https://github.com/valerielouisewilliams/the-punch/wiki/aws.md)
+### Administrative
+[Project Sketch](url)
 
-### [Firebase Notes] (https://github.com/valerielouisewilliams/the-punch/wiki/firebase.md)
-
+### Technical 
+[AWS Notes](url)
+[Firebase Notes](url)
 ---
 
