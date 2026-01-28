@@ -1,14 +1,15 @@
-# 🥊 The Punch 
+# 🥊 The Punch WIKI
+Answers, tutorials, notes
 
 ---
 
-## Quick Links 
+## ✩ Quick Links 
 
-## Administrative
-### [Project Sketch](url)
+## ꕥ Administrative
+### ❀ [Project Sketch](url)
 
-## Technical 
-### [AWS Notes](https://github.com/valerielouisewilliams/the-punch/wiki/AWS-Notes)
-### [Firebase Notes](TODO)
+## ꕥ Technical 
+### ❀ [AWS Notes](https://github.com/valerielouisewilliams/the-punch/wiki/AWS-Notes)
+### ❀ [Firebase Notes](TODO)
 ---
 
