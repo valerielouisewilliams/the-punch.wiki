@@ -70,7 +70,7 @@ Object storage for files (images, media, uploads).
 * Designed for static files
 * Extremely scalable
 * Industry best practice
-Key concept:
+### Key concept:
 S3 = file storage, not logic
 
 ## ⭐️ AWS IAM (Identity & Access Management)
