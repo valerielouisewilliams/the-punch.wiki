@@ -7,10 +7,10 @@ This document explains every cloud service used in The Punch backend, what it do
 ### What it is:
 The cloud platform hosting all Punch backend infrastructure.
 ### Why we use it:
-Industry standard
-Scales well
-Fine-grained control over servers, databases, and storage
-AWS is the umbrella, everything below lives inside it.
+* Industry standard
+* Scales well
+* Fine-grained control over servers, databases, and storage
+* AWS is the umbrella, everything below lives inside it.
 
 ## ⭐️ Amazon EC2 (Elastic Compute Cloud)
 ### What it is:
@@ -43,9 +43,9 @@ A managed MySQL database hosted by AWS.
 * Likes
 * Follows
 ### How it works:
-EC2 connects to RDS over the network
-RDS handles backups, uptime, patching
-You never SSH into RDS — it’s DB-only
+* EC2 connects to RDS over the network
+* RDS handles backups, uptime, patching
+* You never SSH into RDS — it’s DB-only
 ### Why we use it:
 * Safer than running MySQL on EC2
 * Automatic backups
@@ -58,9 +58,9 @@ RDS = persistent data layer
 ### What it is:
 Object storage for files (images, media, uploads).
 ### What we store here:
-Profile pictures
-Future post images
-Basically, any user-uploaded media
+* Profile pictures
+* Future post images
+* Basically, any user-uploaded media
 ### How it works:
 * Backend uploads files to S3
 * S3 returns a public (or signed) URL
